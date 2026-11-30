@@ -99,6 +99,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Stoplight | [Mockoon](https://mockoon.com/), [Prism](https://github.com/stoplightio/prism) |
 | PactFlow | [Pact](https://pact.io/) |
 | BrowserStack / Sauce Labs | [Playwright](https://playwright.dev/), [Selenium](https://www.selenium.dev/) |
+| UptimeRobot | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) |
 
 ## Automation
 
